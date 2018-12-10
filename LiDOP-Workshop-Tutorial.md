@@ -42,3 +42,30 @@
 
 ## Step 7 Check Test GitBucket
 **Use GitBucket**
+1. DemoProject/app/test/integration/test.js <br/>
+2. Change Name in Line 58 <br/>
+3. Checkin change <br/>
+4. GoTo Jenkins and check Pipeline <br/>
+5. Goto LiDOP Main Page <br/>
+ a. Click Selenium Icon, encounter Selenium Node 
+  - How is the app tested?
+
+
+## Step 8 [Quality Assurance] SonarQube 
+**Use Sonarqube, Gitbucket and Jenkins**
+1. Show SonarQube <br/>
+2. Go to Gitbucket <br/>
+i. change App/src/app.js <br/>
+ii. Duplicate line “5” <br/>
+iii. Commit change <br/>
+iv. Check Pipeline <br/>
+3. Check SonarQube <br/> 
+ a. Go to the failed Project <br/>
+  i. Click on Coverage on new Code <br/>
+  ii. Choose the App.js File <br/>
+  iii. Select the line with the error <br/>
+   1. Open <br/> 
+   2. Resolve as won’t fix <br/>
+   3. Add Comment <br/>
+ b. Rebuild pipeline <br/>
+  i. Result green<br/>

@@ -47,8 +47,9 @@
 3. Checkin change <br/>
 4. GoTo Jenkins and check Pipeline <br/>
 5. Goto LiDOP Main Page <br/>
- a. Click Selenium Icon, encounter Selenium Node 
-  - How is the app tested?
+ a. Click Selenium Icon, encounter Selenium Node <br/>
+  - How is the app tested? <br/>
+<br/>
 
 
 ## Step 8 [Quality Assurance] SonarQube 
@@ -69,3 +70,17 @@
    3.1.1.3 Add Comment <br/>
 3.2 Rebuild pipeline <br/>
 3.2.1 Result green<br/>
+
+
+## Step 9 [Change Stages] Deployment
+**Gitbucket and Jenkins**
+1. Goto Bitbucket build/App.Jenkinsfile <br/>
+2. Change Line 63 to stage(“Deploy App for Testing”){ <br/>
+3. Copy Line 63 – 77 <br/>
+4. Add it after Line 98, we are creating a new Stage <br/>
+ a. Rename Stage Deploy App for Pro <br/>
+ b. Change Port to 9110 <br/>
+ c. Commit Change <br/>
+5. Check App <br/>
+ a. /port/9110 <br/>
+

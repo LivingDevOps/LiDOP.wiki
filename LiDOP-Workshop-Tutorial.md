@@ -38,3 +38,7 @@
 ## Step 6 Pipeline Check
 1. Check pipeline in Jenkins <br/>
 2. Check App page <br/>
+
+
+## Step 7 Check Test GitBucket
+**Use GitBucket**

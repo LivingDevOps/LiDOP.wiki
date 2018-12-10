@@ -48,7 +48,7 @@
 4. GoTo Jenkins and check Pipeline <br/>
 5. Goto LiDOP Main Page <br/>
  a. Click Selenium Icon, encounter Selenium Node <br/>
-  - How is the app tested? <br/>
+ - How is the app tested? <br/>
 <br/>
 
 
@@ -62,9 +62,9 @@
 2.4 Check Pipeline <br/>
 3. Check SonarQube <br/> 
 3.1 Go to the failed Project <br/>
-3.1.1 Click on Coverage on new Code <br/>
-3.1.2 Choose the App.js File <br/>
-3.1.3 Select the line with the error <br/>
+ 3.1.1 Click on Coverage on new Code <br/>
+ 3.1.2 Choose the App.js File <br/>
+ 3.1.3 Select the line with the error <br/>
    3.1.1.1 Open <br/> 
    3.1.1.2 Resolve as won’t fix <br/>
    3.1.1.3 Add Comment <br/>
@@ -84,3 +84,18 @@
 5. Check App <br/>
  a. /port/9110 <br/>
 
+
+## Step 10 ELK (Monitoring)
+**Use Jenkins, ELK**
+1. Goto Environment <br/>
+2. Create Service ELK <br/>
+3. Check on LiDOP Main Page for ELK <br/>
+4. Click on ELK icon <br/>
+5. Kibana view loads <br/>
+5. Goto Dashboards and select [Metricbeat Docker] Overview <br/>
+6. Check containers running on LiDOP <br/>
+ a. How many are running? <br/>
+7. Goto Dashboards <br/>
+ a. Select [Metricbeat System] Host overview <br/>
+8. Check the HOST information collected by ELK <br/>
+ a. What is the memory consumption?<br/>

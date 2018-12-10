@@ -4,4 +4,4 @@
 
 **Tutorials**
 
-* [Workshop LiDOP Düsseldorf](https://github.com/LivingDevOps/LiDOP/wiki/LiDOP-Workshop-Tutorial)
+* [Workshop LiDOP](https://github.com/LivingDevOps/LiDOP/wiki/LiDOP-Workshop-Tutorial)

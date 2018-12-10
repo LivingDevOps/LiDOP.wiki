@@ -55,17 +55,17 @@
 **Use Sonarqube, Gitbucket and Jenkins**
 1. Show SonarQube <br/>
 2. Go to Gitbucket <br/>
-i. change App/src/app.js <br/>
-ii. Duplicate line “5” <br/>
-iii. Commit change <br/>
-iv. Check Pipeline <br/>
+2.1 change App/src/app.js <br/>
+2.2 Duplicate line “5” <br/>
+2.3 Commit change <br/>
+2.4 Check Pipeline <br/>
 3. Check SonarQube <br/> 
- a. Go to the failed Project <br/>
-  i. Click on Coverage on new Code <br/>
-  ii. Choose the App.js File <br/>
-  iii. Select the line with the error <br/>
-   1. Open <br/> 
-   2. Resolve as won’t fix <br/>
-   3. Add Comment <br/>
- b. Rebuild pipeline <br/>
-  i. Result green<br/>
+3.1 Go to the failed Project <br/>
+3.1.1 Click on Coverage on new Code <br/>
+3.1.2 Choose the App.js File <br/>
+3.1.3 Select the line with the error <br/>
+   3.1.1.1 Open <br/> 
+   3.1.1.2 Resolve as won’t fix <br/>
+   3.1.1.3 Add Comment <br/>
+3.2 Rebuild pipeline <br/>
+3.2.1 Result green<br/>

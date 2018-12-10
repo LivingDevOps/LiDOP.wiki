@@ -2,6 +2,6 @@
 
 * [Home](https://github.com/LivingDevOps/LiDOP/wiki)
 
-**Tutorial**
+**Tutorials**
 
 * [Workshop LiDOP Düsseldorf](https://github.com/LivingDevOps/LiDOP/wiki/LiDOP-Workshop-Tutorial)

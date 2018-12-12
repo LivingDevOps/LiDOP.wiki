@@ -48,7 +48,7 @@
 4. GoTo Jenkins and check Pipeline <br/>
 5. Goto LiDOP Main Page <br/>
  a. Click Selenium Icon, encounter Selenium Node <br/>
- - How is the app tested? <br/>
+ b. How is the app tested? <br/>
 <br/>
 
 

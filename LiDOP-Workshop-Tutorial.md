@@ -4,7 +4,7 @@
 2. Use Create_Service and build with Parameters for each Service <br/>
  a. Selenium <br/>
  b. SonarQube <br/>
-![Create_Service](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/create_service.png?raw=true)
+![Create_Service](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/create_service.png?raw=true)<br/>
 
 ## Step 2 Load Plugins
 1. Go to LiDOP <br/>
@@ -13,14 +13,14 @@
  a. Select Repo <br/>
  b. Set Clone Repo (Tick CopyRepository)<br/>
  c. Build the pipeline<br/>
-
+![Load Plugin](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/load_plugins.png?raw=true)<br/>
 
 ## Step 3 Build App
 1. Move back to the Jenkins main overview <br/> 
 2. Select your {PROJECTNAME} folder <br/>
 3. Select [Build_Application] pipeline <br/>
 4. Build Now<br/>
-
+![Build Now](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/build_now.png?raw=true)<br/>
 
 ## Step 4 Check Demo Page
 1. Check build history to find the link [goto APP] <br/>
@@ -33,7 +33,7 @@
 2. DemoProject/app/src/app.js <br/>
 3. Change message in Line 19 <br/>
 4. Checkin<br/>
-
+![App.js](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/app.js.png?raw=true)<br/>
 
 ## Step 6 Pipeline Check
 1. Check pipeline in Jenkins <br/>
@@ -44,6 +44,7 @@
 **Use GitBucket**
 1. DemoProject/app/test/integration/test.js <br/>
 2. Change Name in Line 58 <br/>
+![Change Name](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/test.js.png?raw=true)<br/>
 3. Checkin change <br/>
 4. GoTo Jenkins and check Pipeline <br/>
 5. Goto LiDOP Main Page <br/>

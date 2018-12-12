@@ -32,8 +32,9 @@
 1. Sign in <br/>
 2. DemoProject/app/src/app.js <br/>
 3. Change message in Line 19 <br/>
-4. Checkin<br/>
 ![App.js](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/app.js.png?raw=true)<br/>
+4. Checkin<br/>
+
 
 ## Step 6 Pipeline Check
 1. Check pipeline in Jenkins <br/>
@@ -59,6 +60,7 @@
 2. Go to Gitbucket <br/>
 2.1 change App/src/app.js <br/>
 2.2 Duplicate line “5” <br/>
+![App.js](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/app2.js.png?raw=true)<br/>
 2.3 Commit change <br/>
 2.4 Check Pipeline <br/>
 3. Check SonarQube <br/> 
@@ -68,6 +70,7 @@
  3.1.3 Select the line with the error <br/>
    3.1.1.1 Open <br/> 
    3.1.1.2 Resolve as won’t fix <br/>
+![App.js](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/app3.PNG?raw=true)<br/>
    3.1.1.3 Add Comment <br/>
 3.2 Rebuild pipeline <br/>
 3.2.1 Result green<br/>

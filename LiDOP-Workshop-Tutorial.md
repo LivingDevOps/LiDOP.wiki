@@ -4,7 +4,7 @@
 2. Use Create_Service and build with Parameters for each Service <br/>
  a. Selenium <br/>
  b. SonarQube <br/>
-
+![Create_Service](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/create_service.png?raw=true)
 
 ## Step 2 Load Plugins
 1. Go to LiDOP <br/>

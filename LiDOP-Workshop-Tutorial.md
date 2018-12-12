@@ -45,7 +45,7 @@ Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbuc
 ## Step 7 Check Test GitBucket
 **Use GitBucket**
 1. DemoProject/app/test/integration/test.js <br/>
-2. Change Name in Line 58 <br/>
+2. Change Text in Line 58 <br/>
 ![Change Name](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/test.js.png?raw=true)<br/>
 3. Checkin change <br/>
 4. GoTo Jenkins and check Pipeline <br/>

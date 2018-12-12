@@ -26,6 +26,7 @@
 1. Check build history to find the link [goto APP] <br/>
 2. Right-click on APP and open in new TAB <br/>
 3. See the demo page displayed <br/>
+Link to Demo Page:<br/> [http://10.20.30.40:9100/](http://10.20.30.40:9100/)ttp://10.20.30.40:9100/<br/>
 
 ## Step 5 Change Demo Page
 **Use GitBucket**  
@@ -34,7 +35,7 @@
 3. Change message in Line 19 <br/>
 ![App.js](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/app.js.png?raw=true)<br/>
 4. Checkin<br/>
-
+Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbucket)<br/>
 
 ## Step 6 Pipeline Check
 1. Check pipeline in Jenkins <br/>
@@ -51,6 +52,7 @@
 5. Goto LiDOP Main Page <br/>
  a. Click Selenium Icon, encounter Selenium Node <br/>
  b. How is the app tested? <br/>
+Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbucket)<br/> Link to Lidop MainPage:<br/> [http://10.20.30.40/](http://10.20.30.40/)<br/>
 <br/>
 
 
@@ -87,7 +89,7 @@
  c. Commit Change <br/>
 5. Check App <br/>
  a. /port/9110 <br/>
-
+Link to Demo Page:<br/> [http://10.20.30.40:9110/](http://10.20.30.40:9110/)<br/>
 
 ## Step 10 ELK (Monitoring)
 **Use Jenkins, ELK**

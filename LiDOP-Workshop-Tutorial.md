@@ -12,7 +12,7 @@
 3. Build with Parameters <br/>
  a. Select Repo <br/>
  b. Set Clone Repo (Tick CopyRepository)<br/>
- c. Build the pipeline<br/>
+ c. Build the pipeline <br/>
 ![Load Plugin](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/load_plugins.png?raw=true)<br/>
 
 ## Step 3 Build App

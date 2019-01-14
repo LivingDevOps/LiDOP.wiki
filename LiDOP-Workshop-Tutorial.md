@@ -3,7 +3,8 @@
 1. Clone the Git Repository - git clone https://github.com/LivingDevOps/LiDOP.git <br/>
 2. Go to the Lidop Directory - cd lidop <br/>
 3. Start Lidop Virtual Machine - vagrant up <br/>
-## Step 1 Create Service
+
+## Step 2 Create Service
 **Use Jenkins**
 1. Go to Environment <br/>
 2. Use Create_Service and build with Parameters for each Service <br/>
@@ -11,7 +12,7 @@
  b. SonarQube <br/>
 ![Create_Service](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/create_service.png?raw=true)<br/>
 
-## Step 2 Load Plugins
+## Step 3 Load Plugins
 1. Go to LiDOP <br/>
 2. Load Plugin <br/>
 3. Build with Parameters <br/>
@@ -20,20 +21,20 @@
  c. Build the pipeline <br/>
 ![Load Plugin](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/load_plugins.png?raw=true)<br/>
 
-## Step 3 Build App
+## Step 4 Build App
 1. Move back to the Jenkins main overview <br/> 
 2. Select your {PROJECTNAME} folder <br/>
 3. Select [Build_Application] pipeline <br/>
 4. Build Now<br/>
 ![Build Now](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/build_now.png?raw=true)<br/>
 
-## Step 4 Check Demo Page
+## Step 5 Check Demo Page
 1. Check build history to find the link [goto APP] <br/>
 2. Right-click on APP and open in new TAB <br/>
 3. See the demo page displayed <br/><br/>
 Link to Demo Page:<br/> [http://10.20.30.40:9100/](http://10.20.30.40:9100/)ttp://10.20.30.40:9100/<br/>
 
-## Step 5 Change Demo Page
+## Step 6 Change Demo Page
 **Use GitBucket**  
 1. Sign in <br/>
 2. DemoProject/app/src/app.js <br/>
@@ -42,12 +43,12 @@ Link to Demo Page:<br/> [http://10.20.30.40:9100/](http://10.20.30.40:9100/)ttp:
 4. Checkin<br/><br/>
 Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbucket)<br/>
 
-## Step 6 Pipeline Check
+## Step 7 Pipeline Check
 1. Check pipeline in Jenkins <br/>
 2. Check App page <br/>
 
 
-## Step 7 Check Test GitBucket
+## Step 8 Check Test GitBucket
 **Use GitBucket**
 1. DemoProject/app/test/integration/test.js <br/>
 2. Change Text in Line 58 <br/>
@@ -61,7 +62,7 @@ Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbuc
 <br/>
 
 
-## Step 8 [Quality Assurance] SonarQube 
+## Step 9 [Quality Assurance] SonarQube 
 **Use Sonarqube, Gitbucket and Jenkins**
 1. Show SonarQube <br/>
 2. Go to Gitbucket <br/>
@@ -83,7 +84,7 @@ Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbuc
 3.2.1 Result green<br/>
 
 
-## Step 9 [Change Stages] Deployment
+## Step 10 [Change Stages] Deployment
 **Gitbucket and Jenkins**
 1. Goto Bitbucket build/App.Jenkinsfile <br/>
 2. Change Line 63 to stage(“Deploy App for Testing”){ <br/>
@@ -96,7 +97,7 @@ Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbuc
  a. /port/9110 <br/><br/>
 Link to Demo Page:<br/> [http://10.20.30.40:9110/](http://10.20.30.40:9110/)<br/>
 
-## Step 10 ELK (Monitoring)
+## Step 11 ELK (Monitoring)
 **Use Jenkins, ELK**
 1. Goto Environment <br/>
 2. Create Service ELK <br/>

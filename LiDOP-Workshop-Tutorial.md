@@ -1,5 +1,5 @@
 ## Step 1 Start LiDOP
-**Use Terminal**
+**On a windows machine, use cmd or powershell and not git bash for executing vagrant up**
 1. Clone the Git Repository - git clone https://github.com/LivingDevOps/LiDOP.git <br/>
 2. Go to the Lidop Directory - cd lidop <br/>
 3. Start Lidop Virtual Machine - vagrant up <br/>

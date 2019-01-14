@@ -1,5 +1,3 @@
-#Installation
-
 ## Prerequisites
 The following Software must be installed to run LiDOP
 - Virtualbox https://www.virtualbox.org/wiki/Downloads

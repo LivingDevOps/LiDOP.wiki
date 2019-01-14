@@ -32,7 +32,7 @@
 1. Check build history to find the link [goto APP] <br/>
 2. Right-click on APP and open in new TAB <br/>
 3. See the demo page displayed <br/><br/>
-Link to Demo Page:<br/> [http://10.20.30.40:9100/](http://10.20.30.40:9100/)ttp://10.20.30.40:9100/<br/>
+Link to Demo Page:<br/> [http://10.20.30.40:9100/]<br/>
 
 ## Step 6 Change Demo Page
 **Use GitBucket**  
@@ -43,12 +43,7 @@ Link to Demo Page:<br/> [http://10.20.30.40:9100/](http://10.20.30.40:9100/)ttp:
 4. Checkin<br/><br/>
 Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbucket)<br/>
 
-## Step 7 Pipeline Check
-1. Check pipeline in Jenkins <br/>
-2. Check App page <br/>
-
-
-## Step 8 Check Test GitBucket
+## Step 7 Check Test GitBucket
 **Use GitBucket**
 1. DemoProject/app/test/integration/test.js <br/>
 2. Change Text in Line 58 <br/>
@@ -62,7 +57,7 @@ Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbuc
 <br/>
 
 
-## Step 9 [Quality Assurance] SonarQube 
+## Step 8 [Quality Assurance] SonarQube 
 **Use Sonarqube, Gitbucket and Jenkins**
 1. Show SonarQube <br/>
 2. Go to Gitbucket <br/>
@@ -84,7 +79,7 @@ Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbuc
 3.2.1 Result green<br/>
 
 
-## Step 10 [Change Stages] Deployment
+## Step 9 [Change Stages] Deployment
 **Gitbucket and Jenkins**
 1. Goto Bitbucket build/App.Jenkinsfile <br/>
 2. Change Line 63 to stage(“Deploy App for Testing”){ <br/>
@@ -97,7 +92,7 @@ Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbuc
  a. /port/9110 <br/><br/>
 Link to Demo Page:<br/> [http://10.20.30.40:9110/](http://10.20.30.40:9110/)<br/>
 
-## Step 11 ELK (Monitoring)
+## Step 10 ELK (Monitoring)
 **Use Jenkins, ELK**
 1. Goto Environment <br/>
 2. Create Service ELK <br/>

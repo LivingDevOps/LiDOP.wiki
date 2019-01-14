@@ -1,3 +1,8 @@
+## Step 1 Start LiDOP
+**Use Terminal**
+1. Clone the Git Repository - git clone https://github.com/LivingDevOps/LiDOP.git <br/>
+2. Go to the Lidop Directory - cd lidop <br/>
+3. Start Lidop Virtual Machine - vagrant up <br/>
 ## Step 1 Create Service
 **Use Jenkins**
 1. Go to Environment <br/>

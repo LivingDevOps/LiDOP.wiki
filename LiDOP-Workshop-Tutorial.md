@@ -25,6 +25,7 @@ vagrant up
  b. Set Clone Repo (Tick CopyRepository)<br/>
  c. Build the pipeline <br/>
 ![Load Plugin](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/load_plugins.png?raw=true)<br/>
+https://github.com/LivingDevOps/LiDOP.helloworld_nodejs.git
 
 ## Step 4 Build App
 1. Move back to the Jenkins main overview <br/> 

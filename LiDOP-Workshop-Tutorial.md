@@ -44,7 +44,7 @@ Link to Demo Page:<br/> [http://10.20.30.40:9100/]<br/>
 **Use GitBucket**  
 1. Sign in <br/>
 2. DemoProject/app/src/app.js <br/>
-3. Change message in Line 19 <br/>
+3. Change message in Line 17 <br/>
 ![App.js](https://github.com/LivingDevOps/LiDOP/blob/master/wiki/pictures/app.js.png?raw=true)<br/>
 4. Checkin<br/><br/>
 Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbucket)<br/>

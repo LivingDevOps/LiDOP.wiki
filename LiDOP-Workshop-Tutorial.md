@@ -57,8 +57,7 @@ Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbuc
 3. Checkin change <br/>
 4. GoTo Jenkins and check Pipeline <br/>
 5. Goto LiDOP Main Page <br/>
- a. Click Selenium Icon, encounter Selenium Node <br/>
- b. How is the app tested? <br/><br/>
+ a. Click Selenium Icon, encounter Selenium Node <br/><br/>
 Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbucket)<br/><br/> Link to Lidop MainPage:<br/> [http://10.20.30.40/](http://10.20.30.40/)<br/>
 <br/>
 

@@ -97,17 +97,4 @@ Link to Gitbucket:<br/> [http://10.20.30.40/gitbucket](http://10.20.30.40/gitbuc
  a. /port/9110 <br/><br/>
 Link to Demo Page:<br/> [http://10.20.30.40:9110/](http://10.20.30.40:9110/)<br/>
 
-## Step 10 ELK (Monitoring)
-**Use Jenkins, ELK**
-1. Goto Environment <br/>
-2. Create Service ELK <br/>
-3. Check on LiDOP Main Page for ELK <br/>
-4. Click on ELK icon <br/>
-5. Kibana view loads <br/>
-5. Goto Dashboards and select [Metricbeat Docker] Overview <br/>
-6. Check containers running on LiDOP <br/>
- a. How many are running? <br/>
-7. Goto Dashboards <br/>
- a. Select [Metricbeat System] Host overview <br/>
-8. Check the HOST information collected by ELK <br/>
- a. What is the memory consumption?<br/>
+
